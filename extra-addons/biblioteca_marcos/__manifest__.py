@@ -1,8 +1,8 @@
 {
-    'name': 'Biblioteca Marcos',
+    'name': 'Biblioteca de Carla',
     'version': '1.0',
     'summary': 'Gestión básica de libros para alumnos',
-    'author': 'Marcos Mateos',
+    'author': 'Carla Morales',
     'depends': ['base'],
     'data': [
         'security/ir.model.access.csv',
